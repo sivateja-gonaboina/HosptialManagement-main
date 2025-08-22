@@ -1,0 +1,47 @@
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+  "name": "Akhil Korivi",
+  "email": "akhilkorivi@example.com",
+  "password": "akhil82",
+  "role": "admin",
+  "phoneNo": "9908073472"
+}
+
+admin = [
+  {
+    venkatanaveenkumarjanapati@gmail.com, 
+    jvn@123
+  }
+]
+
+doctors = [
+  {
+    kalyankamisetty4@gmail.com, 
+    pk@123
+  }
+  {
+    ravikishorekantragunta@gmail.com, 
+    bhai@123
+  }
+  {
+    charanjanapati6@gmail.com, 
+    charan@123
+  }
+]
+
+patients = [
+  {
+    srinivasarao.com12@gmail.com, 
+    srinu@123
+  }
+  {
+    kasarampremkumar@gmail.com, 
+    prem@123
+  }
+  {
+    kagithasanthosh31@gmail.com, 
+    santhosh@123
+  }
+]

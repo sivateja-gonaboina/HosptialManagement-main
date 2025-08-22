@@ -1,0 +1,124 @@
+.appointments-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9fafb;
+}
+
+.appointments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.appointments-header h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.appointments-header select {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: white;
+}
+
+.appointments-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.appointment-card {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.appointment-info p {
+  margin: 0.3rem 0;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.status {
+  margin-top: 0.5rem;
+  padding: 0.3rem 0.8rem;
+  display: inline-block;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.status.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status.approved {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.status.completed {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.status.cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.action-buttons button {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.action-buttons .approve {
+  background-color: #10b981;
+}
+
+.action-buttons .approve:hover {
+  background-color: #059669;
+}
+
+.action-buttons .reschedule {
+  background-color: #f59e0b;
+}
+
+.action-buttons .reschedule:hover {
+  background-color: #d97706;
+}
+
+.action-buttons .cancel {
+  background-color: #ef4444;
+}
+
+.action-buttons .cancel:hover {
+  background-color: #dc2626;
+}
+
+.empty-message {
+  text-align: center;
+  margin-top: 4rem;
+  color: #6b7280;
+}

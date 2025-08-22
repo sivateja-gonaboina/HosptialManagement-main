@@ -1,0 +1,83 @@
+/* General Styles */
+.appointment-container {
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+    max-width: 100%;
+    min-height: 100vh;
+    margin: auto;
+    background-color: #f4f6f9;
+}
+
+/* Page Title */
+.title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Doctors List */
+.doctors-list {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Doctor Card */
+.doctor-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.doctor-card:hover {
+    transform: scale(1.05);
+}
+
+/* Doctor Name */
+.doctor-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #34495e;
+    margin-bottom: 5px;
+}
+
+/* Doctor Specialty */
+.doctor-specialty {
+    font-size: 16px;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+}
+
+/* Doctor Experience */
+.doctor-experience {
+    font-size: 14px;
+    color: #95a5a6;
+    margin-bottom: 10px;
+}
+
+/* Book Appointment Button */
+.book-btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    width: 100%;
+}
+
+.book-btn:hover {
+    background: #2980b9;
+}

@@ -1,0 +1,61 @@
+.appointments-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+}
+
+.appointment-card {
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    border-left: 5px solid #4CAF50; /* Green border for a professional look */
+    text-align: left;
+    margin: 20px;
+}
+
+.appointment-card:hover {
+    transform: translateY(-5px);
+}
+
+.appointment-card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.appointment-card p {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+}
+
+.appointment-card strong {
+    color: #222;
+}
+
+.appointment-card .status {
+    font-weight: bold;
+    text-transform: capitalize;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.appointment-card .status.pending {
+    background-color: #ffcc00;
+    color: #333;
+}
+
+.appointment-card .status.accepted {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.appointment-card .status.rejected {
+    background-color: #e74c3c;
+    color: white;
+}
